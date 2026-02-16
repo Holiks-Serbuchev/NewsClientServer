@@ -1,0 +1,466 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5390923D-D3DE-E6F9-F6A4-2BAADF8E77FA}|ClientApp\\ClientApp.csproj|c:\\users\\drser\\source\\repos\\newsclientserver\\clientapp\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5390923D-D3DE-E6F9-F6A4-2BAADF8E77FA}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|c:\\users\\drser\\source\\repos\\newsclientserver\\server\\repository\\newsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|solutionrelative:server\\repository\\newsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|c:\\users\\drser\\source\\repos\\newsclientserver\\server\\services\\newsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|solutionrelative:server\\services\\newsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|c:\\users\\drser\\source\\repos\\newsclientserver\\server\\controllers\\newscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|solutionrelative:server\\controllers\\newscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5390923D-D3DE-E6F9-F6A4-2BAADF8E77FA}|ClientApp\\ClientApp.csproj|c:\\users\\drser\\source\\repos\\newsclientserver\\clientapp\\viewmodels\\editnewsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5390923D-D3DE-E6F9-F6A4-2BAADF8E77FA}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\viewmodels\\editnewsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5390923D-D3DE-E6F9-F6A4-2BAADF8E77FA}|ClientApp\\ClientApp.csproj|c:\\users\\drser\\source\\repos\\newsclientserver\\clientapp\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5390923D-D3DE-E6F9-F6A4-2BAADF8E77FA}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5390923D-D3DE-E6F9-F6A4-2BAADF8E77FA}|ClientApp\\ClientApp.csproj|c:\\users\\drser\\source\\repos\\newsclientserver\\clientapp\\views\\editnewswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5390923D-D3DE-E6F9-F6A4-2BAADF8E77FA}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\views\\editnewswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5390923D-D3DE-E6F9-F6A4-2BAADF8E77FA}|ClientApp\\ClientApp.csproj|c:\\users\\drser\\source\\repos\\newsclientserver\\clientapp\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5390923D-D3DE-E6F9-F6A4-2BAADF8E77FA}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|c:\\users\\drser\\source\\repos\\newsclientserver\\server\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|solutionrelative:server\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|c:\\users\\drser\\source\\repos\\newsclientserver\\server\\repository\\inewsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|solutionrelative:server\\repository\\inewsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|c:\\users\\drser\\source\\repos\\newsclientserver\\server\\services\\inewsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|solutionrelative:server\\services\\inewsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5390923D-D3DE-E6F9-F6A4-2BAADF8E77FA}|ClientApp\\ClientApp.csproj|c:\\users\\drser\\source\\repos\\newsclientserver\\clientapp\\services\\newsclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5390923D-D3DE-E6F9-F6A4-2BAADF8E77FA}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\services\\newsclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5390923D-D3DE-E6F9-F6A4-2BAADF8E77FA}|ClientApp\\ClientApp.csproj|c:\\users\\drser\\source\\repos\\newsclientserver\\clientapp\\services\\inewsclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5390923D-D3DE-E6F9-F6A4-2BAADF8E77FA}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\services\\inewsclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|c:\\users\\drser\\source\\repos\\newsclientserver\\server\\server.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|solutionrelative:server\\server.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|c:\\users\\drser\\source\\repos\\newsclientserver\\server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|solutionrelative:server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|c:\\users\\drser\\source\\repos\\newsclientserver\\server\\migrations\\20260215134456_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|solutionrelative:server\\migrations\\20260215134456_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|c:\\users\\drser\\source\\repos\\newsclientserver\\server\\data\\news.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|solutionrelative:server\\data\\news.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|c:\\users\\drser\\source\\repos\\newsclientserver\\server\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|solutionrelative:server\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5390923D-D3DE-E6F9-F6A4-2BAADF8E77FA}|ClientApp\\ClientApp.csproj|c:\\users\\drser\\source\\repos\\newsclientserver\\clientapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5390923D-D3DE-E6F9-F6A4-2BAADF8E77FA}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5390923D-D3DE-E6F9-F6A4-2BAADF8E77FA}|ClientApp\\ClientApp.csproj|c:\\users\\drser\\source\\repos\\newsclientserver\\clientapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5390923D-D3DE-E6F9-F6A4-2BAADF8E77FA}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\drser\\AppData\\Local\\Temp\\.vsdbgsrc\\b49ace08f4cd26a4f275d628999a0f91ccb8a1892704530d9e6f5bd1284082f1\\ResourcePart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5390923D-D3DE-E6F9-F6A4-2BAADF8E77FA}|ClientApp\\ClientApp.csproj|c:\\users\\drser\\source\\repos\\newsclientserver\\clientapp\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5390923D-D3DE-E6F9-F6A4-2BAADF8E77FA}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|c:\\users\\drser\\source\\repos\\newsclientserver\\server\\models\\getnewsresultmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|solutionrelative:server\\models\\getnewsresultmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5390923D-D3DE-E6F9-F6A4-2BAADF8E77FA}|ClientApp\\ClientApp.csproj|c:\\users\\drser\\source\\repos\\newsclientserver\\clientapp\\views\\editnewswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5390923D-D3DE-E6F9-F6A4-2BAADF8E77FA}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\views\\editnewswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5390923D-D3DE-E6F9-F6A4-2BAADF8E77FA}|ClientApp\\ClientApp.csproj|c:\\users\\drser\\source\\repos\\newsclientserver\\clientapp\\models\\news.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5390923D-D3DE-E6F9-F6A4-2BAADF8E77FA}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\models\\news.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5390923D-D3DE-E6F9-F6A4-2BAADF8E77FA}|ClientApp\\ClientApp.csproj|c:\\users\\drser\\source\\repos\\newsclientserver\\clientapp\\models\\getnewsresultmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5390923D-D3DE-E6F9-F6A4-2BAADF8E77FA}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\models\\getnewsresultmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5390923D-D3DE-E6F9-F6A4-2BAADF8E77FA}|ClientApp\\ClientApp.csproj|c:\\users\\drser\\source\\repos\\newsclientserver\\clientapp\\clientapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5390923D-D3DE-E6F9-F6A4-2BAADF8E77FA}|ClientApp\\ClientApp.csproj|solutionrelative:clientapp\\clientapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|c:\\users\\drser\\source\\repos\\newsclientserver\\server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3461765F-60A1-21BC-764E-FC799869FE2F}|Server\\Server.csproj|solutionrelative:server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\ClientApp\\Views\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ClientApp\\Views\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\ClientApp\\Views\\MainWindow.xaml.cs",
+              "RelativeToolTip": "ClientApp\\Views\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwCMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T19:38:35.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EditNewsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\ClientApp\\ViewModels\\EditNewsViewModel.cs",
+              "RelativeDocumentMoniker": "ClientApp\\ViewModels\\EditNewsViewModel.cs",
+              "ToolTip": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\ClientApp\\ViewModels\\EditNewsViewModel.cs",
+              "RelativeToolTip": "ClientApp\\ViewModels\\EditNewsViewModel.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T23:28:10.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NewsController.cs",
+              "DocumentMoniker": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\Server\\Controllers\\NewsController.cs",
+              "RelativeDocumentMoniker": "Server\\Controllers\\NewsController.cs",
+              "ToolTip": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\Server\\Controllers\\NewsController.cs",
+              "RelativeToolTip": "Server\\Controllers\\NewsController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T21:12:47.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NewsService.cs",
+              "DocumentMoniker": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\Server\\Services\\NewsService.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\NewsService.cs",
+              "ToolTip": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\Server\\Services\\NewsService.cs",
+              "RelativeToolTip": "Server\\Services\\NewsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T12:49:55.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NewsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\Server\\Repository\\NewsRepository.cs",
+              "RelativeDocumentMoniker": "Server\\Repository\\NewsRepository.cs",
+              "ToolTip": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\Server\\Repository\\NewsRepository.cs",
+              "RelativeToolTip": "Server\\Repository\\NewsRepository.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowDsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T12:50:58.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\ClientApp\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "ClientApp\\Views\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\ClientApp\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "ClientApp\\Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-15T16:18:53.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "INewsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\Server\\Repository\\INewsRepository.cs",
+              "RelativeDocumentMoniker": "Server\\Repository\\INewsRepository.cs",
+              "ToolTip": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\Server\\Repository\\INewsRepository.cs",
+              "RelativeToolTip": "Server\\Repository\\INewsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T12:50:51.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppDBContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\Server\\Migrations\\AppDBContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Server\\Migrations\\AppDBContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\Server\\Migrations\\AppDBContextModelSnapshot.cs",
+              "RelativeToolTip": "Server\\Migrations\\AppDBContextModelSnapshot.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T13:45:24.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EditNewsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\ClientApp\\Views\\EditNewsWindow.xaml",
+              "RelativeDocumentMoniker": "ClientApp\\Views\\EditNewsWindow.xaml",
+              "ToolTip": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\ClientApp\\Views\\EditNewsWindow.xaml",
+              "RelativeToolTip": "ClientApp\\Views\\EditNewsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-15T23:16:05.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\ClientApp\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "ClientApp\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\ClientApp\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "ClientApp\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAwwBQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T16:08:52.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "INewsService.cs",
+              "DocumentMoniker": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\Server\\Services\\INewsService.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\INewsService.cs",
+              "ToolTip": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\Server\\Services\\INewsService.cs",
+              "RelativeToolTip": "Server\\Services\\INewsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T12:50:07.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "NewsClient.cs",
+              "DocumentMoniker": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\ClientApp\\Services\\NewsClient.cs",
+              "RelativeDocumentMoniker": "ClientApp\\Services\\NewsClient.cs",
+              "ToolTip": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\ClientApp\\Services\\NewsClient.cs",
+              "RelativeToolTip": "ClientApp\\Services\\NewsClient.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T16:56:57.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Server.http",
+              "DocumentMoniker": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\Server\\Server.http",
+              "RelativeDocumentMoniker": "Server\\Server.http",
+              "ToolTip": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\Server\\Server.http",
+              "RelativeToolTip": "Server\\Server.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-02-12T21:34:25.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\Server\\Program.cs",
+              "RelativeDocumentMoniker": "Server\\Program.cs",
+              "ToolTip": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\Server\\Program.cs",
+              "RelativeToolTip": "Server\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAMwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T21:17:30.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "INewsClient.cs",
+              "DocumentMoniker": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\ClientApp\\Services\\INewsClient.cs",
+              "RelativeDocumentMoniker": "ClientApp\\Services\\INewsClient.cs",
+              "ToolTip": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\ClientApp\\Services\\INewsClient.cs",
+              "RelativeToolTip": "ClientApp\\Services\\INewsClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T09:40:48.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20260215134456_init.cs",
+              "DocumentMoniker": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\Server\\Migrations\\20260215134456_init.cs",
+              "RelativeDocumentMoniker": "Server\\Migrations\\20260215134456_init.cs",
+              "ToolTip": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\Server\\Migrations\\20260215134456_init.cs",
+              "RelativeToolTip": "Server\\Migrations\\20260215134456_init.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T13:44:56.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "News.cs",
+              "DocumentMoniker": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\Server\\Data\\News.cs",
+              "RelativeDocumentMoniker": "Server\\Data\\News.cs",
+              "ToolTip": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\Server\\Data\\News.cs",
+              "RelativeToolTip": "Server\\Data\\News.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T13:10:50.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AppDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\Server\\Data\\AppDBContext.cs",
+              "RelativeDocumentMoniker": "Server\\Data\\AppDBContext.cs",
+              "ToolTip": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\Server\\Data\\AppDBContext.cs",
+              "RelativeToolTip": "Server\\Data\\AppDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T13:01:24.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\ClientApp\\App.xaml.cs",
+              "RelativeDocumentMoniker": "ClientApp\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\ClientApp\\App.xaml.cs",
+              "RelativeToolTip": "ClientApp\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T19:47:44.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\ClientApp\\App.xaml",
+              "RelativeDocumentMoniker": "ClientApp\\App.xaml",
+              "ToolTip": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\ClientApp\\App.xaml",
+              "RelativeToolTip": "ClientApp\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-12T19:47:44.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ResourcePart.cs",
+              "DocumentMoniker": "C:\\Users\\drser\\AppData\\Local\\Temp\\.vsdbgsrc\\b49ace08f4cd26a4f275d628999a0f91ccb8a1892704530d9e6f5bd1284082f1\\ResourcePart.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\b49ace08f4cd26a4f275d628999a0f91ccb8a1892704530d9e6f5bd1284082f1\\ResourcePart.cs",
+              "ToolTip": "C:\\Users\\drser\\AppData\\Local\\Temp\\.vsdbgsrc\\b49ace08f4cd26a4f275d628999a0f91ccb8a1892704530d9e6f5bd1284082f1\\ResourcePart.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\b49ace08f4cd26a4f275d628999a0f91ccb8a1892704530d9e6f5bd1284082f1\\ResourcePart.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "ViewState": "AgIAABYAAAAAAAAAAAAnwCcAAAAEAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T09:19:33.621Z",
+              "EditorCaption": " [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\ClientApp\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "ClientApp\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\ClientApp\\AssemblyInfo.cs",
+              "RelativeToolTip": "ClientApp\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T15:12:22.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GetNewsResultModel.cs",
+              "DocumentMoniker": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\Server\\Models\\GetNewsResultModel.cs",
+              "RelativeDocumentMoniker": "Server\\Models\\GetNewsResultModel.cs",
+              "ToolTip": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\Server\\Models\\GetNewsResultModel.cs",
+              "RelativeToolTip": "Server\\Models\\GetNewsResultModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T19:09:46.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "GetNewsResultModel.cs",
+              "DocumentMoniker": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\ClientApp\\Models\\GetNewsResultModel.cs",
+              "RelativeDocumentMoniker": "ClientApp\\Models\\GetNewsResultModel.cs",
+              "ToolTip": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\ClientApp\\Models\\GetNewsResultModel.cs",
+              "RelativeToolTip": "ClientApp\\Models\\GetNewsResultModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T19:17:00.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "News.cs",
+              "DocumentMoniker": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\ClientApp\\Models\\News.cs",
+              "RelativeDocumentMoniker": "ClientApp\\Models\\News.cs",
+              "ToolTip": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\ClientApp\\Models\\News.cs",
+              "RelativeToolTip": "ClientApp\\Models\\News.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T14:24:58.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EditNewsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\ClientApp\\Views\\EditNewsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ClientApp\\Views\\EditNewsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\ClientApp\\Views\\EditNewsWindow.xaml.cs",
+              "RelativeToolTip": "ClientApp\\Views\\EditNewsWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T23:27:36.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ClientApp.csproj",
+              "DocumentMoniker": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\ClientApp\\ClientApp.csproj",
+              "RelativeDocumentMoniker": "ClientApp\\ClientApp.csproj",
+              "ToolTip": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\ClientApp\\ClientApp.csproj",
+              "RelativeToolTip": "ClientApp\\ClientApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-15T19:59:48.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\Server\\appsettings.json",
+              "RelativeDocumentMoniker": "Server\\appsettings.json",
+              "ToolTip": "C:\\Users\\drser\\source\\repos\\NewsClientServer\\Server\\appsettings.json",
+              "RelativeToolTip": "Server\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-12T21:34:15.984Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
